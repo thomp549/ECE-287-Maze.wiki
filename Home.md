@@ -114,3 +114,7 @@ The maze program on the DE1-SoC board demonstrates the integration of Verilog-ba
 - Randomization aspects for finite mazes.
 
 ---
+
+## Citations
+
+-
