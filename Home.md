@@ -40,7 +40,7 @@ This project implements a maze program created using **Quartus** (a program used
 ### 4. Points System
 - Points are awarded based on how quickly the player finishes the maze.
 - A higher score is given if the player completes the maze faster, encouraging quicker solutions.
-- Scores are displayed on _________.
+- Scores are displayed on 7-segment display after the maze is complete or after the time runs out.
 
 ### 5. Display Logic
 - The maze is rendered on the LCD screen, showing the current position of the character and walls of the maze.
@@ -82,11 +82,11 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 3. **Finish**:
    - When the player reaches the exit of the maze, the timer stops, and the final time is recorded.
-   - The score is calculated and displayed on the LCS screen.
+   - The score is calculated and displayed on the 7-segment display.
 
 4. **Game Over**:
    - Once the player finishes the maze or runs out of time, the game ends.
-   - The player can start a new round by ___.
+   - The player can start a new round by flipping sw9 to on and pressing all four buttons at once.
 
 ---
 
