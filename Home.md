@@ -7,7 +7,7 @@ This project implements a maze program created using **Quartus** (a program used
 (Link for video)
 
 ---
-#Background Information
+# Background Information
 ## Hardware Setup
 
 - **Development Board**: DE1-SoC.
