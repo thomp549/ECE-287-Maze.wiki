@@ -2,7 +2,7 @@
 ### By David Bartolin and Bryce Thompson
 ## Overview
 
-This project implements a maze program created using **Quartus** (a program used for programming FPGA devices and designing digital circuits) to connect **Verilog** (a hardware description language) to a **DE1-SoC** (a FPGA board) board. The program uses four buttons on the **DE1-SoC** board to control a character and display information on a computer monitor. A countdown timer appears on the LEDs of the board, and points are awarded on each of the three main levels dependent on how fast the maze is completed. Once the main level is completed you can use outside java code to randomize the maze.
+This project implements a maze program created using **Quartus** (a program used for programming FPGA devices and designing digital circuits) to connect **Verilog** (a hardware description language) to a **DE1-SoC** (a FPGA board) board. The program uses four buttons on the **DE1-SoC** board to control a character and display information on a computer monitor. A countdown timer appears on the LEDs of the board, and points are awarded dependent on how fast the maze is completed. Once the main level is completed you can use outside java code to randomize the maze.
 
 (Link for video)
 
@@ -30,7 +30,7 @@ This project implements a maze program created using **Quartus** (a program used
 - A countdown timer is implemented in Verilog, which starts when the player begins navigating the maze.
 - The timer value is displayed on a 7-segment display.
 - The timer decreases in real-time, and points are awarded based on the remaining time when the player reaches the end of the maze.
-- The timer starts at ___ seconds.
+- The timer starts at six minutes.
 
 ### 3. Control Logic
 - The player controls the character using the DE1-SoC's input buttons (up, down, left, right).
@@ -74,7 +74,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 1. **Start**:
    - The program starts when the player _______.
-   - The timer begins its countdown from a set value (___ seconds).
+   - The timer begins its countdown from a set value (six minutes).
 
 2. **Player Movement**:
    - The player uses the directional buttons to move the character through the maze.
