@@ -83,7 +83,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
    - The score is calculated and displayed on the LCS screen.
 
 4. **Game Over**:
-   - Once the player finishes all mazes or runs out of time and the game ends.
+   - Once the player finishes the maze or runs out of time, the game ends.
    - The player can start a new round by ___.
 
 ---
