@@ -99,12 +99,6 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ---
 
-## Conclusion
-
-The maze program on the DE1-SoC board demonstrates the integration of Verilog-based hardware control, with interactive user input and display. The program uses real-time systems and score tracking to challenge the user to find quick solutions to mental hurdles, all implemented using FPGA hardware and the Quartus application.
-
----
-
 ## Features
 
 - Real-time maze solving with user input.
@@ -122,6 +116,12 @@ The maze program on the DE1-SoC board demonstrates the integration of Verilog-ba
 -
 -
 -
+
+---
+
+## Conclusion
+
+The maze program on the DE1-SoC board demonstrates the integration of Verilog-based hardware control, with interactive user input and display. The program uses real-time systems and score tracking to challenge the user to find quick solutions to mental hurdles, all implemented using FPGA hardware and the Quartus application.
 
 ---
 
