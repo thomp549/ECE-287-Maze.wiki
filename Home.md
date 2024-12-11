@@ -116,7 +116,7 @@ The maze program on the DE1-SoC board demonstrates the integration of Verilog-ba
 ## Design
 (Link for video)
 
-# Improvements
+### Improvements
 
 -
 -
