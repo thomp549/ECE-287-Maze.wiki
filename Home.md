@@ -15,7 +15,7 @@ This project implements a maze program created using **Quartus** (a program used
   - **Button Inputs**: Each of the four buttons on the board can be held to make the character move in a specific direction..
   - **Switches**: Used to reset maze.
 - **Outputs**:
-  - **LCD Display**: Shows the maze and character's position as well as points..
+  - **VGA Display**: Shows the maze and character's position as well as points..
   - **LEDs**: Visual indicator of the countdown timer.
 
 ---
@@ -42,7 +42,7 @@ This project implements a maze program created using **Quartus** (a program used
 - Scores are displayed on 7-segment display after the maze is complete or after the time runs out.
 
 ### 5. Display Logic
-- The maze is rendered on the LCD screen, showing the current position of the character and walls of the maze.
+- The maze is rendered on a screen using VGA output, showing the current position of the character and walls of the maze.
 - As the player moves, the screen updates to reflect the new position of the character.
 - The countdown timer is also shown on the 7-segment display.
 
@@ -112,7 +112,7 @@ The maze program on the DE1-SoC board demonstrates the integration of Verilog-ba
 
 - Real-time maze solving with user input.
 - Countdown timer with points awarded based on time remaining.
-- Interactive display on LCD and 7-segment displays.
+- Interactive display using VGA output and 7-segment displays.
 - Randomization aspects for finite mazes.
 
 ---
