@@ -7,7 +7,7 @@ This project implements a maze program created using **Quartus** (a program used
 (Link for video)
 
 ---
-
+#Background Information
 ## Hardware Setup
 
 - **Development Board**: DE1-SoC.
@@ -18,7 +18,6 @@ This project implements a maze program created using **Quartus** (a program used
   - **VGA Display**: Shows the maze and character's position as well as points..
   - **LEDs**: Visual indicator of the countdown timer.
 
----
 
 ## System Components
 
