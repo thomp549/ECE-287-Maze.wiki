@@ -34,7 +34,7 @@ This project implements a maze program created using **Quartus** (a program used
 ### 3. Control Logic
 - The player controls the character using the DE1-SoC's input buttons (up, down, left, right).
 - The Verilog code processes these inputs and updates the character's position in the maze.
-- The maze logic checks for collisions with walls to prevent movement into invalid cells by checking the color of the next pixel.
+- The maze logic checks for collisions with walls to prevent movement into invalid cells by checking the mif file value.
 
 ### 4. Points System
 - Points are awarded based on how quickly the player finishes the maze.
