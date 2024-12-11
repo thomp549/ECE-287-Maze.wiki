@@ -2,7 +2,7 @@
 ### By David Bartolin and Bryce Thompson
 ## Overview
 
-This project implements a maze program created using **Quartus** (a program used for programming FPGA devices and designing digital circuits) to connect **Verilog** (a hardware description language) to a **DE1-SoC** (a FPGA board) board. The program uses four buttons on the **DE1-SoC** board to control a character and display information on a computer monitor. A countdown timer appears on the LEDs of the board, and points are awarded on each of the three main levels dependent on how fast the maze is completed. Once the three main levels are completed the third maze is repeatable but the maze will use a linear-feedback shift register to scramble the level.
+This project implements a maze program created using **Quartus** (a program used for programming FPGA devices and designing digital circuits) to connect **Verilog** (a hardware description language) to a **DE1-SoC** (a FPGA board) board. The program uses four buttons on the **DE1-SoC** board to control a character and display information on a computer monitor. A countdown timer appears on the LEDs of the board, and points are awarded on each of the three main levels dependent on how fast the maze is completed. Once the main level is completed you can use outside java code to randomize the maze.
 
 ---
 
@@ -112,6 +112,6 @@ The maze program on the DE1-SoC board demonstrates the integration of Verilog-ba
 - Real-time maze solving with user input.
 - Countdown timer with points awarded based on time remaining.
 - Interactive display on LCD and 7-segment displays.
-- Multiple maze levels and randomization aspects for finite mazes.
+- Randomization aspects for finite mazes.
 
 ---
