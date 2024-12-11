@@ -45,6 +45,18 @@ This project implements a maze program created using **Quartus** (a program used
 - As the player moves, the screen updates to reflect the new position of the character.
 - The countdown timer is also shown on the 7-segment display.
 
+
+## Quartus Development Environment
+
+### 1. Quartus Setup
+- **Quartus** is used to synthesize and implement the Verilog code onto the DE1-SoC board.
+- The Verilog files are compiled, and the FPGA configuration is generated through the Quartus software.
+- The FPGA configuration is uploaded to the DE1-SoC board via the USB-Blaster cable.
+
+### 2. Programming the FPGA
+- After successful compilation, the code and logic is downloaded to the DE1-SoC board.
+- The program runs directly on the FPGA, where it interacts with the physical buttons, LEDs, and displays.
+
 ---
 
 ## Verilog Code
@@ -85,19 +97,6 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 4. **Game Over**:
    - Once the player finishes the maze or runs out of time, the game ends.
    - The player can start a new round by flipping sw9 to on and pressing all four buttons at once.
-
----
-
-## Quartus Development Environment
-
-### 1. Quartus Setup
-- **Quartus** is used to synthesize and implement the Verilog code onto the DE1-SoC board.
-- The Verilog files are compiled, and the FPGA configuration is generated through the Quartus software.
-- The FPGA configuration is uploaded to the DE1-SoC board via the USB-Blaster cable.
-
-### 2. Programming the FPGA
-- After successful compilation, the code and logic is downloaded to the DE1-SoC board.
-- The program runs directly on the FPGA, where it interacts with the physical buttons, LEDs, and displays.
 
 ---
 
