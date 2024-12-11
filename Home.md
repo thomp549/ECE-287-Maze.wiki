@@ -24,7 +24,6 @@ This project implements a maze program created using **Quartus** (a program used
 
 ### 1. Maze Representation
 - The maze is represented as a 2D grid stored in memory.
-- Each cell in the maze is either a path or a wall. The maze levels are pre-defined and/or randomized, allowing for different levels of difficulty.
 
 ### 2. Timer
 - A countdown timer is implemented in Verilog, which starts when the player begins navigating the maze.
