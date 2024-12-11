@@ -96,7 +96,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 - The FPGA configuration is uploaded to the DE1-SoC board via the USB-Blaster cable.
 
 ### 2. Programming the FPGA
-- After successful compilation, the generated bitstream is downloaded to the DE1-SoC board.
+- After successful compilation, the code and logic is downloaded to the DE1-SoC board.
 - The program runs directly on the FPGA, where it interacts with the physical buttons, LEDs, and displays.
 
 ---
