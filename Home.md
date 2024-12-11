@@ -73,12 +73,12 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 ## Program Flow
 
 1. **Start**:
-   - The program starts when the player _______.
+   - The program starts when the player hits a button.
    - The timer begins its countdown from a set value (six minutes).
 
 2. **Player Movement**:
    - The player uses the directional buttons to move the character through the maze.
-   - The system checks if the next move is valid by using a ___ table to check the color of the next pixel.
+   - The system checks if the next move is valid by using a mif file to check if the next pixel is valid.
 
 3. **Finish**:
    - When the player reaches the exit of the maze, the timer stops, and the final time is recorded.
