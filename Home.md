@@ -65,19 +65,22 @@ This project is a real-time maze navigation program created with Verilog and exe
 The core logic of this maze solver program is written in **Verilog**. The main components of the Verilog code include:
 
 ### 1. Maze Memory (RAM)
-
+- The code loads a mif file with the maze information into the memory using altsyncram.
+- The maze was encoded into the mif file using 1s and 0s for walls and open space.
+- The player's location is stored using (x, y) coordinates.
 
 ### 2. Movement Controller
-
+- 
+- 
 
 ### 3. Timer
-
+- Counts down from 6 minutes, displaying minutes, seconds, and milliseconds remaining.
+- 
 
 ### 4. Score Calculation
-
-
-### 5. Main Controller
-
+- Calculated with minutes, seconds, and milliseconds remaining individually.
+- The bigger the unit of time the more points.
+- Using binary multiplication and addition.
 
 ---
 
