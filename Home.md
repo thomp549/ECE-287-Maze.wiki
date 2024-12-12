@@ -2,8 +2,6 @@
 ### By David Bartolin and Bryce Thompson
 ## Overview
 
-This project implements a maze program created using **Quartus** to connect **Verilog** to a FPGA (**DE1-SoC**) board. The program uses four buttons on the **DE1-SoC** board to control a character and display information on a computer monitor. A countdown timer appears on the LEDs of the board, and points are awarded dependent on how fast the maze is completed. Once the main level is completed you can use outside java code to randomize the maze. 
-
 This project is a real-time maze navigation program created with Verilog and executed on a FPGA board. The objective is to navigate a hard coded maze within 6 minutes and get a high score. The board acts to control the moveable character and reset the maze. The purpose of the program is to challenge users in a fun and competitive way.
 
 ---
@@ -65,9 +63,9 @@ This project is a real-time maze navigation program created with Verilog and exe
 The core logic of this maze solver program is written in **Verilog**. The main components of the Verilog code include:
 
 ### 1. Maze Memory (RAM)
-- The code loads a mif file with the maze information into the memory using altsyncram.
-- The maze was encoded into the mif file using 1s and 0s for walls and open space.
-- The player's location is stored using (x, y) coordinates.
+- The code loads a mif file with the maze information preloaded.
+- The mif file uses 1s and 0s to determine walls and open space.
+- The player's location is stored and drawn to screen using a variable.
 
 ### 2. Movement Controller
 - Four moveable directions (up, down, left, and right).
@@ -75,11 +73,12 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ### 3. Timer
 - Counts down from 6 minutes, displaying minutes, seconds, and milliseconds remaining.
+- The counter is a finite state machine.
 
 ### 4. Score Calculation
 - Calculated with minutes, seconds, and milliseconds remaining individually.
 - The bigger the unit of time the more points.
-- Uses binary multiplication and addition.
+- Uses binary multiplication, division, and addition.
 
 ---
 
