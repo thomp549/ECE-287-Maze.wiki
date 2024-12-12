@@ -11,12 +11,12 @@ This project is a real-time maze navigation program created with Verilog and exe
 # Background Information
 ## Hardware Setup
 
-- **Development Board**: DE1-SoC.
+- **Development Board**: DE1-SoC for computing and controls.
 - **Inputs**: 
   - **Button Inputs**: Each of the four buttons on the board can be held to make the character move in a specific direction..
   - **Switches**: Used to reset maze.
 - **Outputs**:
-  - **VGA Display**: Shows the maze and character's position as well as points..
+  - **VGA Display**: Shows the maze and character's position as well as points.
   - **LEDs**: Visual indicator of the countdown timer.
 
 
@@ -126,7 +126,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ## Conclusion
 
-The maze program on the DE1-SoC board demonstrates the integration of Verilog-based hardware control, with interactive user input and display. The program uses real-time systems and score tracking to challenge the user to find quick solutions to mental hurdles, all implemented using FPGA hardware and the Quartus application.
+The maze program on the DE1-SoC board demonstrates the integration of Verilog-based hardware control, with interactive user input and display. The program uses real-time systems and score tracking to challenge the user to find quick solutions to mental hurdles, all implemented using FPGA hardware and the Quartus application. This was achieved using several files to connect ideas like player movement to the maze. 
 
 ---
 
