@@ -111,7 +111,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 
 ## Design
-(Link for video)
+[(Link for video)](https://www.youtube.com/watch?v=wuxvJwfg8wg&ab_channel=DavidBartolin)
 
 ### Improvements
 
