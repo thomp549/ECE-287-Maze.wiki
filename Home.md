@@ -78,7 +78,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 ### 4. Score Calculation
 - Calculated with minutes, seconds, and milliseconds remaining individually.
 - The bigger the unit of time the more points.
-- Uses binary multiplication, division, and addition.
+- Uses binary multiplication, division, and addition (score = (minutes * 11'd520) + ((seconds + 8'd37) * 8'd4) + ((miliseconds / 8'd10));).
 
 ---
 
