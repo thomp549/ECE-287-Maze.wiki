@@ -118,8 +118,8 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 ### Improvements
 
 - Upscale the maze to make it more visible and easier to navigate.
+- Add more mazes
 - 
--
 -
 
 ---
