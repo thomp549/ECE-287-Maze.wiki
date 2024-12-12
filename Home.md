@@ -75,7 +75,6 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ### 3. Timer
 - Counts down from 6 minutes, displaying minutes, seconds, and milliseconds remaining.
-- 
 
 ### 4. Score Calculation
 - Calculated with minutes, seconds, and milliseconds remaining individually.
