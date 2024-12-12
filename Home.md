@@ -70,8 +70,8 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 - The player's location is stored using (x, y) coordinates.
 
 ### 2. Movement Controller
-- 
-- 
+- Four moveable directions (up, down, left, and right).
+- When a player attempts to move, the program looks for collision using the mif file and current location to determine if the next move is valid.
 
 ### 3. Timer
 - Counts down from 6 minutes, displaying minutes, seconds, and milliseconds remaining.
@@ -117,8 +117,8 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ### Improvements
 
--
--
+- Upscale the maze to make it more visible and easier to navigate.
+- 
 -
 -
 
