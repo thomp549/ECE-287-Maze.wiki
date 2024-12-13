@@ -115,8 +115,6 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ![A completed maze that shows the path used to reach the key and to get to the exit.](https://drive.google.com/file/d/1VJHCIQ-L9wEx8FHpSXW-URLiOj5JMv7T/view?usp=drive_link)
 
-![test](https://drive.google.com/file/d/1VJHCIQ-L9wEx8FHpSXW-URLiOj5JMv7T/view?usp=drive_link)
-
 ### Improvements
 
 - Upscale the maze to make it more visible and easier to navigate.
