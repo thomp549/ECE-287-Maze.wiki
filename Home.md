@@ -112,6 +112,7 @@ The core logic of this maze solver program is written in **Verilog**. The main c
 
 ## Design
 [(Example of program in use.)](https://www.youtube.com/watch?v=wuxvJwfg8wg&ab_channel=DavidBartolin)
+![A completed maze that shows the path used to reach the key and to get to the exit.](file:///C:/Users/Wammy/Downloads/Screenshot_20241212_161739_Gallery.jpg)
 
 ### Improvements
 
