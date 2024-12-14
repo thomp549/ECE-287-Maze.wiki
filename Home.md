@@ -131,4 +131,8 @@ The maze program on the DE1-SoC board demonstrates the integration of Verilog-ba
 
 ## Citations
 
--
+- Java sidewinder Algorithm
+- Jamis Buck, [jamis@jamisbuck.org](mailto:jamis@jamisbuck.org)
+
+- Other
+- Peter Jamieson
